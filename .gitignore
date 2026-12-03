@@ -1,0 +1,6 @@
+data/*
+!data/.htaccess
+!data/index.html
+uploads/*
+!uploads/.htaccess
+music.mp3
